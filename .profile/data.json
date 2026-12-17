@@ -1,5 +1,5 @@
 {
- "key": "dcc12af2",
+ "key": "70a9a451",
  "stars": 31,
  "contributions": 321,
  "repos": 40,
@@ -128,9 +128,13 @@
    {
     "c": 0,
     "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
     "today": true
    },
-   null,
    null,
    null
   ]
